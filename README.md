@@ -1,7 +1,5 @@
 # Projet Yharnam — PE 64-bit Injector
 
-**Auteur :** Antoine Cauvin
-
 ---
 
 ## Vue d'ensemble
@@ -154,7 +152,7 @@ pour chaque caractère c :
 
 ### PEB Walking
 
-`kernel32.dll` est localisé sans aucun import, en parcourant les structures internes du processus :
+`kernel32.dll` est localisé sans aucun import dans l'IAT, en parcourant les structures internes du processus :
 
 ```
 NtCurrentTeb()
