@@ -1,0 +1,31 @@
+# Compiled binaries
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Build artifacts
+*.map
+
+# VS / MSVC
+.vscode/
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+.vs/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VM/disk images
+windows/
+*.img
+*.iso
+
+# Error logs
+error.txt
